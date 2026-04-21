@@ -1,0 +1,105 @@
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-alt: #FAF7F2;
+  --border: #E8E1D4;
+  --text: #1A1612;
+  --text-muted: #5C5244;
+  --text-subtle: #A39781;
+  --copper: #B97333;
+  --copper-dark: #7A492D;
+  --sage: #798367;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+input::placeholder { color: var(--text-subtle); }
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none; margin: 0;
+}
+input[type=number] { -moz-appearance: textfield; }
+
+.text-link {
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.875rem;
+  text-underline-offset: 4px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  align-self: flex-start;
+}
+.text-link:hover { text-decoration: underline; }
+
+.speed-btn {
+  padding: 0.75rem 1rem;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+.speed-btn:hover { border-color: var(--copper); }
+.speed-btn.active {
+  background-color: var(--copper);
+  border-color: var(--copper);
+  color: #FFFFFF;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 1.125rem 1.5rem;
+  background-color: var(--text);
+  color: #FFFFFF;
+  border: 1px solid var(--text);
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+.primary-btn:disabled {
+  background-color: var(--surface-alt);
+  color: var(--text-subtle);
+  border-color: var(--border);
+  cursor: not-allowed;
+}
+
+.cta-link {
+  display: inline-block;
+  padding: 1.125rem 2rem;
+  background-color: var(--copper);
+  color: #FFFFFF;
+  border: 1px solid var(--copper);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+.cta-link:hover {
+  background-color: var(--copper-dark);
+  border-color: var(--copper-dark);
+}
